@@ -1,0 +1,75 @@
+@font-face { font-family: Block; src: url(fonts/Block-ExtraBold.ttf); font-weight: 800; font-display: swap }
+@font-face { font-family: Block; src: url(fonts/Block-SemiBold.ttf); font-weight: 600; font-display: swap }
+@font-face { font-family: Inter; src: url(fonts/Inter-Regular.ttf); font-weight: 400; font-display: swap }
+@font-face { font-family: Inter; src: url(fonts/Inter-SemiBold.ttf); font-weight: 600; font-display: swap }
+:root { color-scheme: dark; --deep: #10173a; --blue: #2b56c8; --sky: #cfe0ff; --sun: #ffe81f; --wheat: #f5b53a; --text: #f4f7ff; --gut: max(5vw, 18px) }
+* { box-sizing: border-box; min-width: 0 }
+html { scroll-behavior: smooth }
+body { margin: 0; background: var(--deep); color: var(--text); font: 17px/1.55 Inter, system-ui, sans-serif }
+img { display: block; max-width: 100%; height: auto }
+h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0 }
+ul { list-style: none }
+h2, h3, .get, nav a { font-family: Block, "Arial Narrow", sans-serif }
+h2 { font-size: clamp(42px, 6vw, 76px); line-height: .95; font-weight: 800; text-wrap: balance }
+h3 { font-size: 29px; line-height: 1.05; font-weight: 800 }
+a { color: inherit }
+a:focus-visible { outline: 3px solid #fff; outline-offset: 4px }
+section, footer { padding: clamp(56px, 8vw, 120px) var(--gut) }
+section > *, footer > * { max-width: 1240px; margin-inline: auto }
+
+.hero { min-height: min(100svh, 980px); display: flex; flex-direction: column; background: linear-gradient(90deg, rgb(16 23 58 / .82), rgb(16 23 58 / .1) 62%), linear-gradient(0deg, var(--deep), transparent 24%), url(img/harbour.webp) 60% 50% / cover }
+nav { display: flex; flex-wrap: wrap; gap: 6px 26px; padding: 18px var(--gut) }
+nav a { font-size: 22px; font-weight: 600; text-decoration: none; padding: 8px 0 }
+nav a:hover { color: var(--sun) }
+.hero-in { margin-block: auto; padding: 12px var(--gut) 72px }
+.hero h1 { width: min(680px, 100%) }
+.lead { font-size: clamp(20px, 2.2vw, 26px); line-height: 1.35; max-width: 25em; margin-block: 22px 28px; text-wrap: balance }
+.get { display: inline-block; background: var(--sun); color: #10173a; font-size: 32px; line-height: 1; font-weight: 800; text-decoration: none; padding: 19px 32px 21px; box-shadow: 0 6px 0 #b98f00; transition: transform .08s, box-shadow .08s }
+.get:hover { background: #fff27a }
+.get:active { transform: translateY(5px); box-shadow: 0 1px 0 #b98f00 }
+.small { font-size: 15px; margin-top: 20px; color: var(--sky) }
+
+.about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px clamp(28px, 5vw, 80px); align-items: center; max-width: calc(1240px + 2 * var(--gut)); margin-inline: auto }
+.about img { max-width: 100% }
+.about p { margin-top: 20px; max-width: 34em }
+
+.modes { background: var(--blue) }
+.posters { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; margin-top: 40px }
+.posters img { width: 100%; aspect-ratio: 480 / 820; object-fit: cover; margin-bottom: 14px }
+.posters p, .multi p { font-size: 16px; line-height: 1.45; margin-top: 6px }
+
+.features { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 28px; max-width: calc(1240px + 2 * var(--gut)); margin-inline: auto }
+.features h2, .wide { grid-column: 1 / -1 }
+.features > * { margin-inline: 0 }
+figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover }
+figcaption { padding-top: 16px }
+figcaption p { margin-top: 6px; max-width: 38em }
+
+.story { background: #05060d }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 36px }
+
+.together > p { font-size: 20px; margin-top: 16px }
+.multi { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 36px }
+.multi img { width: 100%; margin-bottom: 14px }
+
+.start { background: var(--wheat); color: #10173a; display: grid; grid-template-columns: 1fr 1fr; gap: 32px clamp(28px, 5vw, 80px); padding-inline: max(var(--gut), calc((100vw - 1240px) / 2)) }
+.start > * { margin-inline: 0 }
+.start h2 { margin-bottom: 26px }
+.start ol { padding-left: 1.3em; align-self: center }
+.start li + li { margin-top: 12px }
+.start b { font-weight: 600 }
+.note { grid-column: 1 / -1; max-width: 46em }
+.start a:focus-visible { outline-color: #10173a }
+
+footer h2 { font-size: 34px; color: var(--sky) }
+footer li { font: 800 clamp(48px, 9vw, 118px)/.98 Block, "Arial Narrow", sans-serif; margin-top: 8px }
+footer p { margin-top: 36px; font-size: 15px; color: var(--sky) }
+
+@media (max-width: 900px) {
+  .about, .features, .pair, .start { grid-template-columns: minmax(0, 1fr) }
+  .posters { grid-template-columns: repeat(3, 1fr); row-gap: 32px }
+  .multi { grid-template-columns: 1fr 1fr; row-gap: 32px }
+  .hero { background-position: 0 0, 0 0, 48% 50% }
+}
+@media (max-width: 520px) { .posters { grid-template-columns: 1fr 1fr } .get { font-size: 28px; padding-inline: 24px } nav a { font-size: 20px } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .get { transition: none } }
