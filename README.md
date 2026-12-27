@@ -7,3 +7,5 @@ A free Windows game about a small Swedish town: school, tractors, space moose an
 Made by Von Gooner 67 and Kevin Surströmming. Map data © OpenStreetMap contributors. Trees: Meta and World Resources Institute (CC BY 4.0), changed for the game. Building heights: Microsoft (ODbL).
 
 `make_images.py` makes the pictures of the site from the art of the game.
+
+`launcher/` is the launcher. `sh launcher/build.sh` makes `BBL-Launcher.exe` and `launcher.txt`; raise `Version` in `Launcher.cs` first, then launchers that people have renew themselves. The game versions and the update log come from the releases.
