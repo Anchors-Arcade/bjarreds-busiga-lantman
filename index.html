@@ -17,7 +17,7 @@
   <div class="hero-in">
     <h1><img src="img/logo.webp" width="1000" height="486" alt="Bjärreds Busiga Lantmän"></h1>
     <p class="lead">A whole Swedish seaside town to mess around in. Go to school, or don't.</p>
-    <a class="get" href="https://github.com/Anchors-Arcade/bjarreds-busiga-lantman/releases/latest/download/BjarredsBusigaLantman-Windows.zip">Download for Windows</a>
+    <a class="get" data-get href="https://github.com/Anchors-Arcade/bjarreds-busiga-lantman/releases/latest/download/BjarredsBusigaLantman-Windows.zip">Download for Windows</a>
     <p class="small">Free. Version 0.3.0 (671 MB), for 64-bit Windows 10 and 11.</p>
   </div>
 </header>
@@ -29,28 +29,33 @@
     <p><i lang="sv">Busig</i> is Swedish for mischievous. You are a pupil in Bjärred, a small town by the sea in the south of Sweden. There are lessons to go to, teachers to avoid, 16 odd jobs to take and a harbour full of boats that nobody is watching.</p>
     <p>When the school closes at 17:30, everybody goes home. Almost everybody. If you hear whistling, it is El Silbón, and he is looking for you.</p>
   </div>
-  <img src="img/shot-school.webp" width="1600" height="900" alt="The player in the hall of the school, with flags in the ceiling" loading="lazy">
+  <img src="img/shot-school.webp" width="1600" height="900" alt="The player and another pupil in the hall of the school, with flags in the ceiling" loading="lazy">
 </section>
 
 <section class="modes" id="modes">
   <h2>Pick how to play</h2>
+  <p class="hint">Click a gamemode to see what it looks like and what you do in it.</p>
   <ul class="posters">
-    <li><img src="img/mode-sandbox.webp" width="480" height="898" alt="" loading="lazy"><h3>Sandbox</h3><p>The whole town. Do what you want, no pressure.</p></li>
-    <li><img src="img/mode-story.webp" width="480" height="898" alt="" loading="lazy"><h3>Story</h3><p>Break in at night and steal the test answers. Do not let him see you.</p></li>
-    <li><img src="img/mode-survival.webp" width="480" height="898" alt="" loading="lazy"><h3>Survival</h3><p>A real Swedish school week. Skip class and Emilye comes looking.</p></li>
-    <li><img src="img/mode-christmas.webp" width="480" height="898" alt="" loading="lazy"><h3>Christmas</h3><p>Krampus stole the presents. Bring them back before midnight.</p></li>
-    <li><img src="img/mode-julafton.webp" width="480" height="898" alt="" loading="lazy"><h3>Christmas Eve</h3><p>All your relatives are at your house. Find cousin Viktor.</p></li>
-    <li><img src="img/mode-bryggan.webp" width="480" height="898" alt="" loading="lazy"><h3>Långa bryggan</h3><p>The long pier. Watch out for robots.</p></li>
+    <li><button type="button" data-mode="sandbox"><img src="img/mode-sandbox.webp" width="480" height="898" alt="" loading="lazy"><h3>Sandbox</h3><p>The whole town. Do what you want, no pressure.</p></button></li>
+    <li><button type="button" data-mode="story"><img src="img/mode-story.webp" width="480" height="898" alt="" loading="lazy"><h3>Story</h3><p>Break in at night and steal the test answers. Do not let him see you.</p></button></li>
+    <li><button type="button" data-mode="simon"><img src="img/mode-simon.webp" width="480" height="898" alt="" loading="lazy"><h3>Save Simon</h3><p>He is locked in the basement, and he is not alone down there.</p></button></li>
+    <li><button type="button" data-mode="survival"><img src="img/mode-survival.webp" width="480" height="898" alt="" loading="lazy"><h3>Survival</h3><p>A real Swedish school week. Skip class and Emilye comes looking.</p></button></li>
+    <li><button type="button" data-mode="christmas"><img src="img/mode-christmas.webp" width="480" height="898" alt="" loading="lazy"><h3>Christmas</h3><p>Krampus stole the presents. Bring them back before midnight.</p></button></li>
+    <li><button type="button" data-mode="julafton"><img src="img/mode-julafton.webp" width="480" height="898" alt="" loading="lazy"><h3>Christmas Eve</h3><p>All your relatives are at your house. Find cousin Viktor.</p></button></li>
+    <li><button type="button" data-mode="bryggan"><img src="img/mode-bryggan.webp" width="480" height="898" alt="" loading="lazy"><h3>Långa bryggan</h3><p>The long pier. Watch out for robots.</p></button></li>
   </ul>
 </section>
 
 <section class="features" id="features">
   <h2>What is in it</h2>
-  <figure class="wide"><img src="img/shot-town.webp" width="1600" height="900" alt="A street in Bjärred" loading="lazy"><figcaption><h3>All of Bjärred, built from the map</h3><p>Streets, gardens, the harbour and the beach. Drive cars, tractors and scooters, sail, swim, dive, or double-click the map to travel fast.</p></figcaption></figure>
-  <figure><img src="img/shot-phone.webp" width="1600" height="900" alt="The iPinapple phone showing the Missions app" loading="lazy"><figcaption><h3>The iPinapple</h3><p>Your phone has music, texts from friends, a camera, the Missions app and a search engine called Googol.</p></figcaption></figure>
-  <figure><img src="img/shot-wheel.webp" width="1600" height="900" alt="The weapon wheel, with a herring launcher and a potato cannon" loading="lazy"><figcaption><h3>A very odd arsenal</h3><p>A potato cannon, a herring launcher and more, sold from a black ship far out at sea. Pupils can never be hurt.</p></figcaption></figure>
-  <figure><img src="img/shot-moose.webp" width="1600" height="900" alt="The Mooseageddon mission" loading="lazy"><figcaption><h3>Mooseageddon</h3><p>The moose went to space, and they came back angry. You, a Sill-47 and an orbital laser are what Skåne has left.</p></figcaption></figure>
-  <figure><img src="img/shot-night.webp" width="1200" height="675" alt="Two glowing eyes in the dark" loading="lazy"><figcaption><h3>The school after dark</h3><p>From 17:30 to 07:30 it is empty, apart from the one who whistles.</p></figcaption></figure>
+  <figure class="wide"><img src="img/shot-town.webp" width="1600" height="900" alt="The player on a street between yellow and red houses in Bjärred" loading="lazy"><figcaption><h3>All of Bjärred, built from the map</h3><p>Streets, gardens, the harbour and the beach. Drive cars, tractors and scooters, sail, swim, dive, or double-click the map to travel fast.</p></figcaption></figure>
+  <figure><img src="img/shot-lab.webp" width="1600" height="900" alt="The player inside a computer, running towards an orange firewall" loading="lazy"><figcaption><h3>The Ultimate Update</h3><p>The school computer has been updating since 2004. Go inside it, get through the firewall and end the task. Friends can follow you in.</p></figcaption></figure>
+  <figure><img src="img/shot-moose.webp" width="1600" height="900" alt="Two space moose land in a field in front of the player" loading="lazy"><figcaption><h3>Mooseageddon</h3><p>The moose went to space, and they came back angry. You, a Sill-47 and an orbital laser are what Skåne has left.</p></figcaption></figure>
+  <figure><img src="img/shot-yacht.webp" width="1600" height="900" alt="A huge white yacht at sea with the coast behind it" loading="lazy"><figcaption><h3>The gun yacht</h3><p>M/Y Julmust lies far out at sea. Drive a boat up to the hatch in the front, and two beefy men pull you in.</p></figcaption></figure>
+  <figure><img src="img/shot-shop.webp" width="1600" height="900" alt="The weapon shop of Onkel Pang, with a green rifle on the wall" loading="lazy"><figcaption><h3>Onkel Pang's shop</h3><p>Weapons on the walls, upgrades, paint and a shooting range. He calls them garden tools. Pupils can never be hurt.</p></figcaption></figure>
+  <figure><img src="img/shot-phone.webp" width="1600" height="900" alt="The iPinapple phone with a list of missions" loading="lazy"><figcaption><h3>The iPinapple</h3><p>Your phone has music, texts from friends, a camera, the Missions app and a search engine called Googol.</p></figcaption></figure>
+  <figure><img src="img/shot-hall.webp" width="1600" height="900" alt="The green front of the Bonnahallen food shop" loading="lazy"><figcaption><h3>Bonnahallen</h3><p>The big food shop. Fill a basket, pay at the till, or find out what happens if you do not.</p></figcaption></figure>
+  <figure class="wide"><img src="img/shot-night.webp" width="1600" height="900" alt="El Silbón with a glowing face in a dark school corridor" loading="lazy"><figcaption><h3>The school after dark</h3><p>From 17:30 to 07:30 it is empty, apart from the one who whistles.</p></figcaption></figure>
 </section>
 
 <section class="story">
@@ -64,23 +69,26 @@
 <section class="together">
   <h2>Play it together</h2>
   <p>Everybody who types the same room name plays in the same town, with voice chat on Z.</p>
+  <p class="hint">Click one to see how it works.</p>
   <ul class="multi">
-    <li><img src="img/multi-sandbox.webp" width="620" height="635" alt="" loading="lazy"><h3>Sandbox</h3><p>Build ramps and break things.</p></li>
-    <li><img src="img/multi-hide.webp" width="620" height="635" alt="" loading="lazy"><h3>Hide and seek</h3><p>Hide well. Somebody is looking.</p></li>
-    <li><img src="img/multi-props.webp" width="620" height="635" alt="" loading="lazy"><h3>Prop hunt</h3><p>Become a thing, and stand very still.</p></li>
-    <li><img src="img/multi-free.webp" width="620" height="635" alt="" loading="lazy"><h3>Free roam and tag</h3><p>Drive, swim, or be IT.</p></li>
+    <li><button type="button" data-mode="m-sandbox"><img src="img/multi-sandbox.webp" width="620" height="635" alt="" loading="lazy"><h3>Sandbox</h3><p>Build ramps and break things.</p></button></li>
+    <li><button type="button" data-mode="m-hide"><img src="img/multi-hide.webp" width="620" height="635" alt="" loading="lazy"><h3>Hide and seek</h3><p>Hide well. Somebody is looking.</p></button></li>
+    <li><button type="button" data-mode="m-props"><img src="img/multi-props.webp" width="620" height="635" alt="" loading="lazy"><h3>Prop hunt</h3><p>Become a thing, and stand very still.</p></button></li>
+    <li><button type="button" data-mode="m-tag"><img src="img/multi-free.webp" width="620" height="635" alt="" loading="lazy"><h3>Free roam and tag</h3><p>Drive, swim, or be IT.</p></button></li>
   </ul>
 </section>
 
 <section class="start" id="download">
   <div>
     <h2>Get the game</h2>
-    <a class="get" href="https://github.com/Anchors-Arcade/bjarreds-busiga-lantman/releases/latest/download/BjarredsBusigaLantman-Windows.zip">Download for Windows</a>
+    <a class="get" data-get href="https://github.com/Anchors-Arcade/bjarreds-busiga-lantman/releases/latest/download/BjarredsBusigaLantman-Windows.zip">Download for Windows</a>
   </div>
-  <ol>
-    <li>Download the zip file and choose Extract all.</li>
-    <li>Open the folder and start <b>Bjärreds Busiga Lantmän.exe</b>.</li>
-    <li>Windows may say that it does not know the game, because it is not signed. Choose More info, then Run anyway.</li>
+  <ol class="steps" id="steps">
+    <li><b>Open File Explorer.</b> It is the yellow folder on the taskbar, or press the Windows key and E. Click <b>Downloads</b> on the left.</li>
+    <li><b>Unzip the game.</b> Right-click <b>BjarredsBusigaLantman-Windows</b>, choose <b>Extract All</b> and then <b>Extract</b>. If you have an older version, use a new folder.</li>
+    <li><b>Open the new folder</b>, and then the folder <b>Bjärreds Busiga Lantmän</b> inside it.</li>
+    <li><b>Start the game.</b> Double-click <b>Bjärreds Busiga Lantmän.exe</b>, the one with the game's picture.</li>
+    <li><b>If Windows stops it</b>, click <b>More info</b> and then <b>Run anyway</b>. Windows says this because the game is not signed.</li>
   </ol>
   <p class="note">The game has horror, jumpscares and cartoon weapons. Blood is a setting called GORE GALORE, and it is off from the start. You can play in English or Swedish.</p>
 </section>
@@ -91,5 +99,26 @@
   <ul><li>Von Gooner 67</li><li>Kevin Surströmming</li></ul>
   <p>Julmust Entertainment, published by Anchor's Arcade. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Fonts: Barlow Condensed and Inter, under the Open Font License.</p>
 </footer>
+
+<dialog class="mode" id="mode" aria-labelledby="mode-name">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <img id="mode-pic" alt="">
+  <div class="mode-text" aria-live="polite">
+    <h2 id="mode-name"></h2>
+    <p id="mode-about"></p>
+    <ul id="mode-list"></ul>
+    <p class="players" id="mode-players"></p>
+  </div>
+  <div class="turn"><button type="button" id="mode-back">Previous</button><button type="button" id="mode-next">Next</button></div>
+</dialog>
+
+<dialog class="install" id="install" aria-labelledby="install-name">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <h2 id="install-name">How to install it</h2>
+  <p>The download has started. It is 671 MB, so it takes a while. When it is done:</p>
+  <div id="install-steps"></div>
+  <p class="again">Did it not start? <a href="https://github.com/Anchors-Arcade/bjarreds-busiga-lantman/releases/latest/download/BjarredsBusigaLantman-Windows.zip">Download it again</a>. You need a PC with 64-bit Windows 10 or 11.</p>
+</dialog>
+<script src="site.js"></script>
 </body>
 </html>

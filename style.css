@@ -34,8 +34,15 @@ nav a:hover { color: var(--sun) }
 .about p { margin-top: 20px; max-width: 34em }
 
 .modes { background: var(--blue) }
-.posters { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; margin-top: 40px }
+.hint { font-size: 20px; margin-top: 16px }
+.posters button, .multi button { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer }
+.posters img, .multi img { transition: transform .15s, box-shadow .15s }
+.posters button:hover img, .multi button:hover img { transform: translateY(-6px); box-shadow: 0 6px 0 var(--sun) }
+.posters button:hover h3, .multi button:hover h3 { color: var(--sun) }
+button:focus-visible { outline: 3px solid #fff; outline-offset: 4px }
+.posters { display: grid; grid-template-columns: repeat(7, 1fr); gap: 18px; margin-top: 40px }
 .posters img { width: 100%; aspect-ratio: 480 / 820; object-fit: cover; margin-bottom: 14px }
+.posters h3 { font-size: 27px }
 .posters p, .multi p { font-size: 16px; line-height: 1.45; margin-top: 6px }
 
 .features { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 28px; max-width: calc(1240px + 2 * var(--gut)); margin-inline: auto }
@@ -56,8 +63,37 @@ figcaption p { margin-top: 6px; max-width: 38em }
 .start > * { margin-inline: 0 }
 .start h2 { margin-bottom: 26px }
 .start ol { padding-left: 1.3em; align-self: center }
-.start li + li { margin-top: 12px }
-.start b { font-weight: 600 }
+.steps li + li { margin-top: 12px }
+.steps b { font-weight: 600 }
+
+dialog { width: min(980px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 0; overflow: auto; background: var(--deep); color: var(--text) }
+dialog::backdrop { background: rgb(5 6 13 / .8) }
+dialog h2 { font-size: clamp(40px, 5vw, 60px) }
+.close { position: sticky; top: 0; float: right; z-index: 1; width: 52px; height: 52px; margin-bottom: -52px; border: 0; background: var(--deep); color: var(--text); font: 600 32px/1 Inter, sans-serif; cursor: pointer }
+.close:hover { background: var(--sun); color: #10173a }
+.mode:not(.square) { width: min(980px, calc(100vw - 24px), max(83dvh, 480px)) }
+.mode > img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover }
+.mode-text { padding: 24px clamp(18px, 4vw, 40px) 0 }
+.mode-text p { font-size: 20px; line-height: 1.4; margin-top: 10px }
+.mode-text ul { list-style: disc; padding-left: 1.2em; margin-top: 16px }
+.mode-text li + li { margin-top: 6px }
+.mode-text .players { font-size: 16px; margin-top: 18px; color: var(--sky) }
+.turn { display: flex; justify-content: space-between; gap: 12px; padding: 24px clamp(18px, 4vw, 40px) 28px }
+.turn button { border: 0; padding: 11px 22px 13px; background: var(--blue); color: #fff; font: 600 24px/1 Block, "Arial Narrow", sans-serif; cursor: pointer }
+.turn button:hover { background: var(--sun); color: #10173a }
+.install { width: min(680px, calc(100vw - 24px)); background: var(--wheat); color: #10173a; padding: 32px clamp(20px, 5vw, 44px) 36px }
+.install .close { background: var(--wheat); color: #10173a; margin: -20px -20px -32px 0 }
+.install .close:hover { background: #10173a; color: #fff }
+.install h2 { font-size: clamp(34px, 9vw, 60px); padding-right: 40px }
+.install > p { margin-top: 14px }
+.install .steps { padding-left: 1.4em; margin-top: 20px; font-size: 18px }
+.install .steps li::marker { font-family: Block, sans-serif; font-weight: 800 }
+.install :focus-visible { outline-color: #10173a }
+@media (min-width: 760px) {
+  .mode.square[open] { display: grid; grid-template-columns: 5fr 6fr; grid-template-rows: 1fr auto }
+  .square > img { grid-row: 1 / 3; height: 100%; aspect-ratio: auto; min-height: 470px }
+  .square .close { position: absolute; right: 0; margin: 0 }
+}
 .note { grid-column: 1 / -1; max-width: 46em }
 .start a:focus-visible { outline-color: #10173a }
 
@@ -67,9 +103,9 @@ footer p { margin-top: 36px; font-size: 15px; color: var(--sky) }
 
 @media (max-width: 900px) {
   .about, .features, .pair, .start { grid-template-columns: minmax(0, 1fr) }
-  .posters { grid-template-columns: repeat(3, 1fr); row-gap: 32px }
+  .posters { grid-template-columns: repeat(4, 1fr); row-gap: 32px }
   .multi { grid-template-columns: 1fr 1fr; row-gap: 32px }
   .hero { background-position: 0 0, 0 0, 48% 50% }
 }
 @media (max-width: 520px) { .posters { grid-template-columns: 1fr 1fr } .get { font-size: 28px; padding-inline: 24px } nav a { font-size: 20px } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .get { transition: none } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .get, .posters img, .multi img { transition: none } }
